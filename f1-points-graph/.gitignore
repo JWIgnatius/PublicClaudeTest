@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+# generated charts (keep the committed preview.png)
+f1_points_*.html
+test_output.html
